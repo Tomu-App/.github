@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Tomu-App/.github/main/profile/banner-en-dark.png">
+    <img alt="Tomu: shared lists without an account" src="https://raw.githubusercontent.com/Tomu-App/.github/main/profile/banner-en-light.png" width="100%">
+  </picture>
+</p>
+
 # Tomu
 
 [🇩🇪 Deutsch](README.de.md)
